@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mudagani Bhanu Prasad | ECE Student | VLSI Enthusiast</title>
+  <meta name="description" content="Portfolio of Mudagani Bhanu Prasad - Electronics & Communication Engineering Student, VLSI Enthusiast & Web Developer"/>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function() {
+      // ⚠️ REPLACE WITH YOUR ACTUAL PUBLIC KEY (should start with 'user_')
+      emailjs.init("IyGNCgNCeIXUAJ_pb");
+    })();
+  </script>
+  
+  <style>
+    /* ===== CSS VARIABLES & THEME ===== */
+    :root {
+      --primary: #0a192f;
+      --primary-light: #112240;
+      --accent: #64ffda;
+      --accent-hover: #4dd0bf;
+      --text: #ccd6f6;
+      --text-secondary: #8892b0;
+      --bg: #0a192f;
+      --card-bg: #112240;
+      --card-hover: #1a3a5c;
+      --shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+      --transition: all 0.3s ease;
+      --border-radius: 12px;
+      --gradient: linear-gradient(135deg, #64ffda 0%, #00b4d8 100%);
+    }
+
+    [data-theme="light"] {
+      --primary: #ffffff;
+      --primary-light: #f8f9fa;
+      --accent: #0066cc;
+      --accent-hover: #0052a3;
+      --text: #1a1a2e;
+      --text-secondary: #4a4a6a;
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --card-hover: #eef2f7;
+      --shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.15);
+    }
+
+    /* ===== GLOBAL STYLES ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: var(--transition);
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(100, 255, 218, 0.03) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(0, 180, 216, 0.03) 0%, transparent 20%);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        linear-gradient(rgba(100, 255, 218, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(100, 255, 218, 0.03) 1px, transparent 1px);
+      background-size: 50px 50px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    a {
+      text-decoration: none;
+      color: var(--accent);
+      transition: var(--transition);
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .section {
+      padding: 6rem 0;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      margin-bottom: 3rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: var(--gradient);
+      border-radius: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.9rem 2rem;
+      background: var(--gradient);
+      color: var(--primary);
+      font-weight: 600;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(100, 255, 218, 0.5);
+    }
+
+    .btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-outline:hover {
+      background: var(--accent);
+      color: var(--primary);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      border: 1px solid rgba(100, 255, 218, 0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: var(--card-hover);
+      box-shadow: 0 15px 35px -15px rgba(2, 12, 27, 0.8);
+    }
+
+    /* ===== NAVIGATION ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 1.2rem 0;
+      background: rgba(10, 25, 47, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      transition: var(--transition);
+      border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+    }
+
+    [data-theme="light"] nav {
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    nav.scrolled {
+      padding: 0.8rem 0;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-weight: 500;
+      position: relative;
+      padding: 0.5rem 0;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .theme-toggle {
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 1.2rem;
+      cursor: pointer;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .theme-toggle:hover {
+      background: var(--card-bg);
+      transform: rotate(20deg);
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* ===== HERO SECTION ===== */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .hero-text .tagline {
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      font-weight: 500;
+    }
+
+    .hero-text p {
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .profile-img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--accent);
+      box-shadow: 0 0 30px rgba(100, 255, 218, 0.4);
+      transition: var(--transition);
+      background: var(--card-bg);
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05) rotate(2deg);
+      box-shadow: 0 0 50px rgba(100, 255, 218, 0.7);
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    #about .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      margin-bottom: 1.5rem;
+      color: var(--text-secondary);
+    }
+
+    .qualities {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .quality-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .quality-item i {
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+
+    /* ===== EDUCATION SECTION ===== */
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      height: calc(100% - 10px);
+      width: 3px;
+      background: var(--accent);
+      border-radius: 3px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 5px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--primary);
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 0.3rem;
+      font-size: 1.4rem;
+    }
+
+    .timeline-item .institution {
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-item .date {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 0.8rem;
+      display: block;
+    }
+
+    .grade-badge {
+      display: inline-block;
+      background: var(--gradient);
+      color: var(--primary);
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* ===== EXPERIENCE & SKILLS ===== */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .experience-card .role {
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .experience-card .company {
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .experience-card .duration {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .skill-category h4 {
+      margin-bottom: 1.2rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .skill-tag {
+      background: var(--primary-light);
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      border: 1px solid rgba(100, 255, 218, 0.2);
+    }
+
+    .skill-tag:hover {
+      background: var(--accent);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* ===== SERVICES SECTION ===== */
+    .service-card {
+      text-align: center;
+      padding: 2.5rem 2rem;
+    }
+
+    .service-icon {
+      font-size: 3rem;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-icon {
+      transform: scale(1.1) rotate(5deg);
+      color: var(--accent-hover);
+    }
+
+    .service-card h4 {
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+
+    .service-card ul {
+      text-align: left;
+      margin-top: 1rem;
+    }
+
+    .service-card li {
+      color: var(--text-secondary);
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+      padding-left: 1.2rem;
+      position: relative;
+    }
+
+    .service-card li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* ===== PROJECTS/HIGHLIGHTS ===== */
+    .highlight-card {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .highlight-icon {
+      min-width: 50px;
+      height: 50px;
+      background: var(--gradient);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .highlight-content h4 {
+      margin-bottom: 0.5rem;
+    }
+
+    .highlight-content .meta {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-bottom: 0.8rem;
+      display: block;
+    }
+
+    /* ===== CONTACT SECTION ===== */
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+    }
+
+    .contact-info .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .contact-icon {
+      width: 50px;
+      height: 50px;
+      background: var(--card-bg);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .contact-text a {
+      color: var(--text);
+      transition: var(--transition);
+    }
+
+    .contact-text a:hover {
+      color: var(--accent);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .social-link {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: var(--card-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text);
+      font-size: 1.2rem;
+      transition: var(--transition);
+      border: 1px solid rgba(100, 255, 218, 0.2);
+    }
+
+    .social-link:hover {
+      background: var(--accent);
+      color: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .contact-form .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 1rem;
+      background: var(--card-bg);
+      border: 1px solid rgba(100, 255, 218, 0.2);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(100, 255, 218, 0.2);
+    }
+
+    .contact-form textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    /* Form Status Messages */
+    #formStatus {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      padding: 0.8rem;
+      border-radius: 8px;
+      display: none;
+    }
+
+    #formStatus.success {
+      display: block;
+      background: rgba(100, 255, 218, 0.1);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    #formStatus.error {
+      display: block;
+      background: rgba(255, 107, 107, 0.1);
+      border: 1px solid #ff6b6b;
+      color: #ff6b6b;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      border-top: 1px solid rgba(100, 255, 218, 0.1);
+      margin-top: 3rem;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+
+    /* ===== RESPONSIVE DESIGN ===== */
+    @media (max-width: 992px) {
+      .hero-content,
+      .about-content,
+      .contact-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2.8rem;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .hero-image {
+        order: -1;
+      }
+
+      .qualities {
+        justify-content: center;
+      }
+
+      .timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .timeline-item {
+        padding-left: 0;
+        padding-right: 2.5rem;
+        text-align: right;
+      }
+
+      .timeline-item::before {
+        left: auto;
+        right: -7px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: var(--bg);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        transition: var(--transition);
+        padding: 2rem;
+      }
+
+      .nav-links.active {
+        left: 0;
+      }
+
+      .section {
+        padding: 4rem 0;
+      }
+
+      .section-title {
+        font-size: 1.8rem;
+      }
+
+      .hero-text h1 {
+        font-size: 2.3rem;
+      }
+
+      .hero-text .tagline {
+        font-size: 1.2rem;
+      }
+
+      .profile-img {
+        width: 240px;
+        height: 240px;
+      }
+
+      .cards-grid,
+      .skills-container {
+        grid-template-columns: 1fr;
+      }
+
+      .highlight-card {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 1.5rem;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 280px;
+      }
+
+      .section-title {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">BP<span style="color:var(--text)">.</span></a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="section">
+    <div class="container hero-content">
+      <div class="hero-text animate">
+        <h1>Mudagani Bhanu Prasad</h1>
+        <p class="tagline">ECE Student | VLSI Enthusiast | Web Developer</p>
+        <p>Curious and driven Electronics & Communication Engineering undergraduate with a passion for VLSI design, embedded systems, and modern web technologies. Always learning, building, and growing.</p>
+        <div class="hero-buttons">
+          <a href="#education" class="btn">View Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image animate delay-1">
+        <img 
+          src="./myphoto.jpg" 
+          alt="Mudagani Bhanu Prasad - ECE Student & VLSI Enthusiast" 
+          class="profile-img"
+          loading="lazy"
+          onerror="this.style.background='linear-gradient(135deg, #1a3a5c, #0a192f)'; this.style.display='flex'; this.style.alignItems='center'; this.style.justifyContent='center'; this.style.color='var(--accent)'; this.style.fontSize='3rem'; this.innerHTML='<i class=\'fas fa-user\'></i>';"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title animate">About Me</h2>
+      <div class="about-content">
+        <div class="about-text animate">
+          <p>I'm a motivated Electronics and Communication Engineering undergraduate at Madanapalle Institute of Technology & Science, passionate about bridging hardware and software domains.</p>
+          <p>My journey combines academic rigor with hands-on learning through internships and workshops. I thrive on solving complex problems, whether designing circuits or crafting clean code.</p>
+          <p>Currently expanding my expertise in VLSI design, semiconductor fundamentals, and full-stack web development—always eager to take on new technical challenges.</p>
+          
+          <div class="qualities">
+            <div class="quality-item"><i class="fas fa-check-circle"></i> <span>Quick Learner</span></div>
+            <div class="quality-item"><i class="fas fa-check-circle"></i> <span>Detail-Oriented</span></div>
+            <div class="quality-item"><i class="fas fa-check-circle"></i> <span>Strong Academic Foundation</span></div>
+            <div class="quality-item"><i class="fas fa-check-circle"></i> <span>Team Collaborator</span></div>
+          </div>
+        </div>
+        <div class="about-image animate delay-1">
+          <div class="card" style="text-align: center; padding: 2.5rem;">
+            <i class="fas fa-microchip" style="font-size: 4rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
+            <h3 style="margin-bottom: 1rem;">Technical Curiosity</h3>
+            <p style="color: var(--text-secondary);">From transistor-level design to responsive web interfaces, I love exploring how things work and building solutions that matter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section" style="background: var(--primary-light);">
+    <div class="container">
+      <h2 class="section-title animate">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item card animate">
+          <h3>B.Tech in Electronics & Communication Engineering</h3>
+          <span class="institution">Madanapalle Institute of Technology & Science</span>
+          <span class="date">2023 – 2027 (Expected)</span>
+          <span class="grade-badge">CGPA: 7.98</span>
+        </div>
+        <div class="timeline-item card animate delay-1">
+          <h3>Intermediate (12th Grade)</h3>
+          <span class="institution">Sri Sai Yeswanth Junior College</span>
+          <span class="date">2021 – 2023</span>
+          <span class="grade-badge">Percentage: 94.9%</span>
+        </div>
+        <div class="timeline-item card animate delay-2">
+          <h3>SSC (10th Grade)</h3>
+          <span class="institution">Sri Balaj High School</span>
+          <span class="date">2020 – 2021</span>
+          <span class="grade-badge">Percentage: 96%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title animate">Experience</h2>
+      <div class="cards-grid">
+        <div class="card experience-card animate">
+          <i class="fas fa-microchip" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h3 class="role">VLSI Intern</h3>
+          <div class="company">YoungMinds Technology</div>
+          <span class="duration"><i class="far fa-clock"></i> 2 months</span>
+          <p style="color: var(--text-secondary);">Gained practical exposure to VLSI fundamentals, CMOS design flow, and industry-standard EDA tools through hands-on projects.</p>
+        </div>
+        
+        <div class="card experience-card animate delay-1">
+          <i class="fas fa-network-wired" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h3 class="role">Networking Virtual Intern</h3>
+          <div class="company">Cisco AICTE Program</div>
+          <span class="duration"><i class="far fa-clock"></i> 3 months</span>
+          <p style="color: var(--text-secondary);">Explored networking protocols, network security fundamentals, and cloud infrastructure concepts through structured virtual labs.</p>
+        </div>
+        
+        <div class="card experience-card animate delay-2">
+          <i class="fas fa-users" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h3 class="role">Workshop Volunteer</h3>
+          <div class="company">College Technical Events</div>
+          <span class="duration"><i class="far fa-calendar"></i> Multiple Events</span>
+          <p style="color: var(--text-secondary);">Coordinated technical workshops, managed participant logistics, and facilitated hands-on learning sessions for peers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section" style="background: var(--primary-light);">
+    <div class="container">
+      <h2 class="section-title animate">Skills</h2>
+      <div class="skills-container">
+        <div class="skill-category card animate">
+          <h4><i class="fas fa-code"></i> Technical Skills</h4>
+          <div class="skill-list">
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">MATLAB</span>
+            <span class="skill-tag">Verilog</span>
+            <span class="skill-tag">Circuit Simulation</span>
+          </div>
+        </div>
+        
+        <div class="skill-category card animate delay-1">
+          <h4><i class="fas fa-chip"></i> Core Electronics & VLSI</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Semiconductor Devices</span>
+            <span class="skill-tag">MOSFET/CMOS</span>
+            <span class="skill-tag">Analog Electronics</span>
+            <span class="skill-tag">Digital Electronics</span>
+            <span class="skill-tag">Microprocessors</span>
+            <span class="skill-tag">Embedded Systems</span>
+            <span class="skill-tag">VLSI Fundamentals</span>
+          </div>
+        </div>
+        
+        <div class="skill-category card animate delay-2">
+          <h4><i class="fas fa-project-diagram"></i> PCB Design</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Schematic Design</span>
+            <span class="skill-tag">PCB Routing</span>
+            <span class="skill-tag">Single/Double Layer</span>
+            <span class="skill-tag">Gerber File Generation</span>
+            <span class="skill-tag">Design for Manufacturing</span>
+          </div>
+        </div>
+        
+        <div class="skill-category card animate delay-3">
+          <h4><i class="fas fa-user-friends"></i> Interpersonal Skills</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Leadership</span>
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Time Management</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title animate">What I Offer</h2>
+      <div class="cards-grid">
+        <div class="card service-card animate">
+          <i class="fas fa-laptop-code service-icon"></i>
+          <h4>Web Development</h4>
+          <ul>
+            <li>Basic portfolio websites</li>
+            <li>Static web pages</li>
+            <li>UI/UX layouts</li>
+            <li>Responsive design</li>
+          </ul>
+        </div>
+        
+        <div class="card service-card animate delay-1">
+          <i class="fas fa-microchip service-icon"></i>
+          <h4>Electronics & VLSI Support</h4>
+          <ul>
+            <li>Circuit design assistance</li>
+            <li>Semiconductor concepts</li>
+            <li>Transistor-level basics</li>
+            <li>Introductory VLSI guidance</li>
+          </ul>
+        </div>
+        
+        <div class="card service-card animate delay-2">
+          <i class="fas fa-drafting-compass service-icon"></i>
+          <h4>PCB Design</h4>
+          <ul>
+            <li>Schematic capture</li>
+            <li>PCB layout design</li>
+            <li>Component placement</li>
+            <li>Fabrication-ready files</li>
+          </ul>
+        </div>
+        
+        <div class="card service-card animate delay-3">
+          <i class="fas fa-graduation-cap service-icon"></i>
+          <h4>Technical Learning Support</h4>
+          <ul>
+            <li>Beginner electronics guidance</li>
+            <li>Academic mini-project help</li>
+            <li>Concept clarification</li>
+            <li>Study resource recommendations</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects/Highlights Section -->
+  <section id="highlights" class="section" style="background: var(--primary-light);">
+    <div class="container">
+      <h2 class="section-title animate">Experience & Learning Highlights</h2>
+      <div class="cards-grid">
+        <div class="card highlight-card animate">
+          <div class="highlight-icon">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="highlight-content">
+            <h4>Embedded Systems & VLSI Workshop</h4>
+            <span class="meta"><i class="far fa-calendar"></i> 15 Days | Hands-on Training</span>
+            <p style="color: var(--text-secondary);">Intensive workshop covering microcontroller programming, sensor interfacing, and introductory VLSI design concepts with practical lab sessions.</p>
+          </div>
+        </div>
+        
+        <div class="card highlight-card animate delay-1">
+          <div class="highlight-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <div class="highlight-content">
+            <h4>Networking & Cybersecurity Workshop</h4>
+            <span class="meta"><i class="far fa-calendar"></i> 3 Days | IEEE Student Branch</span>
+            <p style="color: var(--text-secondary);">Explored network protocols, security fundamentals, and ethical hacking basics through interactive sessions and capture-the-flag challenges.</p>
+          </div>
+        </div>
+        
+        <div class="card highlight-card animate delay-2">
+          <div class="highlight-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <div class="highlight-content">
+            <h4>Internship-Based Practical Exposure</h4>
+            <span class="meta"><i class="fas fa-building"></i> YoungMinds & Cisco AICTE</span>
+            <p style="color: var(--text-secondary);">Applied theoretical knowledge to real-world scenarios in VLSI design flow and networking infrastructure, developing industry-relevant skills.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title animate">Get In Touch</h2>
+      <div class="contact-container">
+        <div class="contact-info animate">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-text">
+              <strong>Email</strong><br>
+              <a href="mailto:bhanuprasadmudagani@gmail.com">bhanuprasadmudagani@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-text">
+              <strong>Phone</strong><br>
+              <a href="tel:+918328687706">+91 83286 87706</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fab fa-github"></i>
+            </div>
+            <div class="contact-text">
+              <strong>GitHub</strong><br>
+              <a href="https://github.com/bhanuprasad1611" target="_blank">github.com/bhanuprasad1611</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fab fa-linkedin"></i>
+            </div>
+            <div class="contact-text">
+              <strong>LinkedIn</strong><br>
+              <a href="https://linkedin.com/in/mudagani-bhanuprasad" target="_blank">mudagani-bhanuprasad</a>
+            </div>
+          </div>
+          
+          <div class="social-links">
+            <a href="https://github.com/bhanuprasad1611" target="_blank" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/mudagani-bhanuprasad" target="_blank" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:bhanuprasadmudagani@gmail.com" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- EmailJS Contact Form -->
+        <form class="contact-form card animate delay-1" id="contactForm">
+          <div class="form-group">
+            <input type="text" name="user_name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="user_email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Your Message" required></textarea>
+          </div>
+          
+          <!-- Hidden fields for EmailJS -->
+          <input type="hidden" name="to_email" value="bhanuprasadmudagani@gmail.com">
+          <input type="hidden" name="subject" value="New Portfolio Contact Message">
+          
+          <button type="submit" class="btn" id="submitBtn">
+            <span id="btnText">Send Message</span>
+            <span id="btnLoading" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+          </button>
+          
+          <!-- Status Message -->
+          <div id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Mudagani Bhanu Prasad. All rights reserved.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.9rem;">Crafted with <i class="fas fa-heart" style="color: var(--accent);"></i> and clean code</p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== DYNAMIC YEAR =====
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ===== THEME TOGGLE =====
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
+    if (savedTheme === 'light' || (!savedTheme && !prefersDark)) {
+      html.setAttribute('data-theme', 'light');
+      themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      if (currentTheme === 'light') {
+        html.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'dark');
+        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+      } else {
+        html.setAttribute('data-theme', 'light');
+        localStorage.setItem('theme', 'light');
+        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+      }
+    });
+
+    // ===== MOBILE NAVIGATION =====
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.innerHTML = navLinks.classList.contains('active') 
+        ? '<i class="fas fa-times"></i>' 
+        : '<i class="fas fa-bars"></i>';
+    });
+    
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+      });
+    });
+
+    // ===== NAVBAR SCROLL EFFECT =====
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // ===== SCROLL ANIMATIONS =====
+    const animateOnScroll = () => {
+      const elements = document.querySelectorAll('.animate');
+      elements.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if (elementTop < windowHeight - 100) {
+          element.style.opacity = '1';
+          element.style.transform = 'translateY(0)';
+        }
+      });
+    };
+    
+    document.querySelectorAll('.animate').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    });
+    
+    window.addEventListener('load', animateOnScroll);
+    window.addEventListener('scroll', animateOnScroll);
+
+    // ===== EMAILJS CONTACT FORM =====
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const submitBtn = document.getElementById('submitBtn');
+      const btnText = document.getElementById('btnText');
+      const btnLoading = document.getElementById('btnLoading');
+      const formStatus = document.getElementById('formStatus');
+      
+      // Show loading state
+      btnText.style.display = 'none';
+      btnLoading.style.display = 'inline';
+      submitBtn.disabled = true;
+      formStatus.className = '';
+      formStatus.innerHTML = '';
+      
+      // Send email via EmailJS
+      emailjs.sendForm(
+        'service_4fx1o6a',      // ✅ Your Service ID
+        'template_4aolcak',     // ✅ UPDATED Template ID
+        this,                   // Form element
+        'IyGNCgNCeIXUAJ_pb'     // ⚠️ REPLACE WITH YOUR PUBLIC KEY (should start with 'user_')
+      )
+      .then((result) => {
+        // Success
+        console.log('✅ Email sent:', result.text);
+        formStatus.className = 'success';
+        formStatus.innerHTML = '<i class="fas fa-check-circle"></i> Message sent successfully! I\'ll get back to you soon.';
+        this.reset();
+      })
+      .catch((error) => {
+        // Error
+        console.error('❌ Email error:', error);
+        
+        let errorMessage = '<i class="fas fa-exclamation-circle"></i> ';
+        
+        if (error.status === 401) {
+          errorMessage += 'Authentication failed. Please check your Public Key.';
+        } else if (error.status === 404) {
+          errorMessage += 'Service or Template not found. Check your IDs.';
+        } else if (error.status === 400) {
+          errorMessage += 'Invalid template variables. Check form field names.';
+        } else if (error.text && error.text.includes('origin')) {
+          errorMessage += 'Domain not authorized. Add your domain in EmailJS security settings.';
+        } else {
+          errorMessage += 'Something went wrong. Error: ' + (error.text || error.message || 'Unknown error');
+        }
+        
+        formStatus.className = 'error';
+        formStatus.innerHTML = errorMessage;
+      })
+      .finally(() => {
+        // Restore button
+        btnText.style.display = 'inline';
+        btnLoading.style.display = 'none';
+        submitBtn.disabled = false;
+        
+        // Clear status after 5 seconds
+        setTimeout(() => {
+          formStatus.className = '';
+          formStatus.innerHTML = '';
+        }, 5000);
+      });
+    });
+
+    // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
